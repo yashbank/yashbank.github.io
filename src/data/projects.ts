@@ -473,9 +473,103 @@ const tradeflow: PortfolioProject = {
   ],
 }
 
+const vijayVeer: PortfolioProject = {
+  slug: 'vijay-veer-roadmaster',
+  title: 'Vijay Veer Roadmaster',
+  category: 'Client website / 3D web experience',
+  tagline: 'A haulage website you can drive',
+  cardLead:
+    'Scroll-driven 3D site for a UK van haulage, freight and courier firm: real-time vans, a van-size picker, a live UK route map and a quote form.',
+  summary:
+    'Client work for a Stoke-on-Trent haulage firm working across the UK, 24/7. The brief was a site that makes a new business customer confident enough to call or ask for a quote, replacing a template that lost enquiries.',
+  role: 'Requirements, design, 3D, full-stack build, launch on the client domain',
+  problem:
+    'The old site used stock photos and emoji icons, and its form only opened an email app, so an enquiry could be lost without anyone knowing.',
+  solution:
+    'A single scroll story built around the vans: real-time 3D scenes for each service, a size picker that shows load space to scale, a UK map that draws the route between two postcodes, and a server-side quote form that lands in the owner\'s inbox.',
+  keyFeatures: [
+    'Real-time 3D vans with lighter quality on phones',
+    'A scene for each service: haulage, freight, courier, logistics',
+    'Van-size picker with dimensions to scale',
+    'Live UK map that routes between two postcodes',
+    'Server-side quote form with email delivery',
+    'Privacy page, SEO setup and accessibility tests',
+  ],
+  highlights: ['Three.js scenes tuned for phones', 'Facts check that blocks a build with unconfirmed details', 'BRD, PRD, architecture and style guide before code'],
+  tech: ['Next.js', 'React', 'TypeScript', 'Three.js', 'Motion', 'Tailwind CSS', 'Playwright'],
+  liveUrl: 'https://vijayveerroadmasters.co.uk',
+  repoUrl: 'https://github.com/yashbank/vijayveerroadmasters-website',
+  status: 'flagship',
+  previewLabel: 'Live site preview',
+  imageSrc: 'projects/vijay-veer-roadmaster-cover.jpg',
+  imageAlt: 'Vijay Veer Roadmaster site: a 3D van on a night road with the headline From anywhere to anywhere in the UK',
+  previewImageObjectPosition: 'center 30%',
+  themeAccent: 'rose',
+  previewMode: 'image',
+  featured: true,
+  archive: false,
+  workflowHowItWorks:
+    'Scrolling drives the camera through the van scenes; picking a size swaps the model to scale; two postcodes draw a route on the UK map; the quote form posts to a server action that emails the owner.',
+  detailSections: [
+    {
+      id: 'client',
+      title: 'Client work, UK',
+      body: 'Built for a UK client from requirements to launch on their own domain, with every open fact tracked until the client confirmed it.',
+    },
+  ],
+}
+
+const highwaySandesh: PortfolioProject = {
+  slug: 'highway-sandesh',
+  title: 'Highway Sandesh',
+  category: 'Client news platform / e-paper',
+  tagline: 'A Hindi newspaper, rebuilt for the web',
+  cardLead:
+    'Hindi and English news site with a page-turning e-paper, newspaper-PDF-to-story drafts, an old Hindi font converter and a role-based newsroom.',
+  summary:
+    'Client work for a Hindi newspaper read by India\'s transport community. Readers get the site and a page-turning e-paper; the newsroom gets an admin where a printed PDF becomes ready-to-edit stories.',
+  role: 'Product design, full-stack build, database security, e-paper and PDF tooling',
+  problem:
+    'The paper existed only in print and as PDFs. Stories were retyped by hand, old Hindi fonts came out as gibberish when copied, and bank details printed in the paper had to stay private.',
+  solution:
+    'An admin that reads each uploaded PDF: it finds the date and issue, covers bank details, uploads only page images, finds headlines, text and photos, and saves them as drafts. Legacy Hindi fonts convert to real Unicode Hindi on import or paste.',
+  keyFeatures: [
+    'Page-turning e-paper with sound, zoom and past issues',
+    'Newspaper PDF to story drafts, dated like the paper',
+    'Old Hindi font converter (Bhaskar, Patrika, Chanakya family)',
+    'English shown only after a person checks the translation',
+    'Owner, editor and reporter roles enforced by row-level security',
+    'Theme editor with draft, preview, publish and roll back',
+  ],
+  highlights: ['Row-level security tested for every table', 'Scheduled publishing in Indian time', 'Bank details hidden in every e-paper image'],
+  tech: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PDF.js', 'Vercel Blob', 'Vitest', 'Playwright'],
+  liveUrl: 'https://highwaysandesh.in',
+  repoUrl: 'https://github.com/yashbank/HighwaySandesh',
+  status: 'flagship',
+  previewLabel: 'Live site preview',
+  imageSrc: 'projects/highway-sandesh-cover.jpg',
+  imageAlt: 'Highway Sandesh front page in Hindi with a lead story slider and navigation',
+  previewImageObjectPosition: 'center 0%',
+  themeAccent: 'rose',
+  previewMode: 'image',
+  featured: true,
+  archive: false,
+  workflowHowItWorks:
+    'Upload the issue PDF; the date and issue number are read, bank details covered, page images published to the e-paper, and each story saved as a draft for an editor to check and publish.',
+  detailSections: [
+    {
+      id: 'client',
+      title: 'Client work',
+      body: 'Built for a newspaper owner, with a newsroom workflow where reporters send stories and editors publish them.',
+    },
+  ],
+}
+
 /** Canonical order for navigation and prev/next */
 export const ALL_PROJECTS: readonly PortfolioProject[] = [
   plantpulse,
+  vijayVeer,
+  highwaySandesh,
   codekraft,
   tradeflow,
   clinq,
